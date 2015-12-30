@@ -5,7 +5,7 @@
     - [index.md](http://smocean.github.io/cla) --- [*@molee1905*]
 + **docs (230)**
     + **about (1)**
-        - [index.md](http://smocean.github.io/docs/about)
+        - [index.md](http://smocean.github.io/docs/about) --- [*@sunshiner*]
     + **developer-guide (18)**
         - [architecture.md](http://smocean.github.io/docs/developer-guide/architecture) --- [*@molee1905*]
         - [code-conventions.md](http://smocean.github.io/docs/developer-guide/code-conventions)
