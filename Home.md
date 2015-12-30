@@ -232,8 +232,8 @@
         - [wrap-regex.md](http://smocean.github.io/docs/rules/wrap-regex) --- [*@molee1905*]
         - [yoda.md](http://smocean.github.io/docs/rules/yoda) --- [*@fengnana*]
     + **user-guide (8)**
-        - [command-line-interface.md](http://smocean.github.io/docs/user-guide/command-line-interface)
-        - [configuring.md](http://smocean.github.io/docs/user-guide/configuring)
+        - [command-line-interface.md](http://smocean.github.io/docs/user-guide/command-line-interface) --- [*@freeyiyi1993*]
+        - [configuring.md](http://smocean.github.io/docs/user-guide/configuring) --- [*@freeyiyi1993*]
         + **formatters (1)**
             - [index.md](http://smocean.github.io/docs/user-guide/formatters)
         - [getting-started.md](http://smocean.github.io/docs/user-guide/getting-started) --- [*@maoshuyu*]
