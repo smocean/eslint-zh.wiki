@@ -8,7 +8,7 @@
         - [index.md](http://smocean.github.io/docs/about) --- [*@sunshiner*]
     + **developer-guide (18)**
         - [architecture.md](http://smocean.github.io/docs/developer-guide/architecture) --- [*@molee1905*]
-        - [code-conventions.md](http://smocean.github.io/docs/developer-guide/code-conventions)
+        - [code-conventions.md](http://smocean.github.io/docs/developer-guide/code-conventions) --- [*@maomaoking*]
         + **contributing (6)**
             - [changes.md](http://smocean.github.io/docs/developer-guide/contributing/changes) --- [*@coocon*] --- [*@molee1905*]
             - [index.md](http://smocean.github.io/docs/developer-guide/contributing/index) --- [*@coocon*]
