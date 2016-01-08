@@ -130,7 +130,7 @@
         - [no-lone-blocks.md](http://smocean.github.io/docs/rules/no-lone-blocks) --- [*@fengnana*]
         - [no-lonely-if.md](http://smocean.github.io/docs/rules/no-lonely-if) --- [*@molee1905*]
         - [no-loop-func.md](http://smocean.github.io/docs/rules/no-loop-func) --- [*@fengnana*]
-        - [no-magic-numbers.md](http://smocean.github.io/docs/rules/no-magic-numbers) --- [*@fengnana*]
+        - [no-magic-numbers.md](http://smocean.github.io/docs/rules/no-magic-numbers) --- [*@fengnana*] --- [*@maoshuyu*]
         - [no-mixed-requires.md](http://smocean.github.io/docs/rules/no-mixed-requires) --- [*@ILFront-End*]
         - [no-mixed-spaces-and-tabs.md](http://smocean.github.io/docs/rules/no-mixed-spaces-and-tabs) --- [*@molee1905*]
         - [no-multi-spaces.md](http://smocean.github.io/docs/rules/no-multi-spaces) --- [*@fengnana*]
