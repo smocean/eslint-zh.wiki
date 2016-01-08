@@ -28,7 +28,7 @@
         - [working-with-rules.md](http://smocean.github.io/docs/developer-guide/working-with-rules) --- [*@molee1905*]
 
     + **rules (203)**
-        - [accessor-pairs.md](http://smocean.github.io/docs/rules/accessor-pairs) --- [*@fengnana*]
+        - [accessor-pairs.md](http://smocean.github.io/docs/rules/accessor-pairs) --- [*@fengnana*] --- [*@ILFront-End*]
         - [array-bracket-spacing.md](http://smocean.github.io/docs/rules/array-bracket-spacing) --- [*@molee1905*]
         - [arrow-body-style.md](http://smocean.github.io/docs/rules/arrow-body-style) --- [*@molee1905*]
         - [arrow-parens.md](http://smocean.github.io/docs/rules/arrow-parens) --- [*@molee1905*]
