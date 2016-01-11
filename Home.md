@@ -1,3 +1,9 @@
+## 介绍
+mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后会有released分支作为纯中文版分支
+
+目前 [http://smocean.github.com](http://smocean.github.com)上的是alpha分支上的
+
+##目录
 
 文件名 --- 翻译者 --- 校对者
 
