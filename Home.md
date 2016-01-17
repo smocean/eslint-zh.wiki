@@ -17,9 +17,9 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
         - [code-conventions.md](http://smocean.github.io/docs/developer-guide/code-conventions) --- [*@maomaoking*]
         + **contributing (6)**
             - [changes.md](http://smocean.github.io/docs/developer-guide/contributing/changes) --- [*@coocon*] --- [*@molee1905*]
-            - [index.md](http://smocean.github.io/docs/developer-guide/contributing/index) --- [*@coocon*]
+            - [index.md](http://smocean.github.io/docs/developer-guide/contributing/index) --- [*@coocon*] --- [*@molee1905*]
             - [new-rules.md](http://smocean.github.io/docs/developer-guide/contributing/new-rules) --- [*@coocon*] --- [*@molee1905*]
-            - [pull-requests.md](http://smocean.github.io/docs/developer-guide/contributing/pull-requests) --- [*@coocon*]
+            - [pull-requests.md](http://smocean.github.io/docs/developer-guide/contributing/pull-requests) --- [*@coocon*] --- [*@molee1905*]
             - [reporting-bugs.md](http://smocean.github.io/docs/developer-guide/contributing/reporting-bugs) --- [*@molee1905*]
             - [working-on-issues.md](http://smocean.github.io/docs/developer-guide/contributing/working-on-issues) --- [*@molee1905*]
         - [development-environment.md](http://smocean.github.io/docs/developer-guide/development-environment) --- [*@maoshuyu*]
