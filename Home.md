@@ -101,7 +101,7 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
         - [no-debugger.md](http://smocean.github.io/docs/rules/no-debugger) --- [*@ybbjegj*] --- [*@molee1905*]
         - [no-delete-var.md](http://smocean.github.io/docs/rules/no-delete-var) --- [*@ILFront-End*]
         - [no-div-regex.md](http://smocean.github.io/docs/rules/no-div-regex) --- [*@fengnana*]
-        - [no-dupe-args.md](http://smocean.github.io/docs/rules/no-dupe-args) --- [*@ybbjegj*]
+        - [no-dupe-args.md](http://smocean.github.io/docs/rules/no-dupe-args) --- [*@ybbjegj*] --- [*@molee1905*]
         - [no-dupe-class-members.md](http://smocean.github.io/docs/rules/no-dupe-class-members) --- [*@molee1905*]
         - [no-dupe-keys.md](http://smocean.github.io/docs/rules/no-dupe-keys) --- [*@ybbjegj*]
         - [no-duplicate-case.md](http://smocean.github.io/docs/rules/no-duplicate-case) --- [*@ybbjegj*]
