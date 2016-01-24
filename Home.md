@@ -110,7 +110,7 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
         - [no-empty-class.md](http://smocean.github.io/docs/rules/no-empty-class) --- [*@yanggao40*]
         - [no-empty-label.md](http://smocean.github.io/docs/rules/no-empty-label) --- [*@fengnana*]
         - [no-empty-pattern.md](http://smocean.github.io/docs/rules/no-empty-pattern) --- [*@fengnana*]
-        - [no-empty.md](http://smocean.github.io/docs/rules/no-empty) --- [*@ybbjegj*]
+        - [no-empty.md](http://smocean.github.io/docs/rules/no-empty) --- [*@ybbjegj*] --- [*@molee1905*]
         - [no-eq-null.md](http://smocean.github.io/docs/rules/no-eq-null) --- [*@fengnana*]
         - [no-eval.md](http://smocean.github.io/docs/rules/no-eval) --- [*@fengnana*]
         - [no-ex-assign.md](http://smocean.github.io/docs/rules/no-ex-assign) --- [*@ybbjegj*]
