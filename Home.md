@@ -98,7 +98,7 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
         - [no-constant-condition.md](http://smocean.github.io/docs/rules/no-constant-condition) --- [*@ybbjegj*] --- [*@molee1905*]
         - [no-continue.md](http://smocean.github.io/docs/rules/no-continue) --- [*@molee1905*]
         - [no-control-regex.md](http://smocean.github.io/docs/rules/no-control-regex) --- [*@ybbjegj*] --- [*@molee1905*]
-        - [no-debugger.md](http://smocean.github.io/docs/rules/no-debugger) --- [*@ybbjegj*]
+        - [no-debugger.md](http://smocean.github.io/docs/rules/no-debugger) --- [*@ybbjegj*] --- [*@molee1905*]
         - [no-delete-var.md](http://smocean.github.io/docs/rules/no-delete-var) --- [*@ILFront-End*]
         - [no-div-regex.md](http://smocean.github.io/docs/rules/no-div-regex) --- [*@fengnana*]
         - [no-dupe-args.md](http://smocean.github.io/docs/rules/no-dupe-args) --- [*@ybbjegj*]
