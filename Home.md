@@ -93,7 +93,7 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
         - [no-class-assign.md](http://smocean.github.io/docs/rules/no-class-assign) --- [*@molee1905*]
         - [no-comma-dangle.md](http://smocean.github.io/docs/rules/no-comma-dangle) --- [*@yanggao40*]
         - [no-cond-assign.md](http://smocean.github.io/docs/rules/no-cond-assign) --- [*@ybbjegj*] --- [*@molee1905*]
-        - [no-console.md](http://smocean.github.io/docs/rules/no-console) --- [*@ybbjegj*]
+        - [no-console.md](http://smocean.github.io/docs/rules/no-console) --- [*@ybbjegj*] --- [*@molee1905*]
         - [no-const-assign.md](http://smocean.github.io/docs/rules/no-const-assign) --- [*@molee1905*]
         - [no-constant-condition.md](http://smocean.github.io/docs/rules/no-constant-condition) --- [*@ybbjegj*]
         - [no-continue.md](http://smocean.github.io/docs/rules/no-continue) --- [*@molee1905*]
