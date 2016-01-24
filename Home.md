@@ -106,7 +106,7 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
         - [no-dupe-keys.md](http://smocean.github.io/docs/rules/no-dupe-keys) --- [*@ybbjegj*]
         - [no-duplicate-case.md](http://smocean.github.io/docs/rules/no-duplicate-case) --- [*@ybbjegj*]
         - [no-else-return.md](http://smocean.github.io/docs/rules/no-else-return) --- [*@fengnana*]
-        - [no-empty-character-class.md](http://smocean.github.io/docs/rules/no-empty-character-class) --- [*@ybbjegj*]
+        - [no-empty-character-class.md](http://smocean.github.io/docs/rules/no-empty-character-class) --- [*@ybbjegj*] --- [*@molee1905*]
         - [no-empty-class.md](http://smocean.github.io/docs/rules/no-empty-class) --- [*@yanggao40*]
         - [no-empty-label.md](http://smocean.github.io/docs/rules/no-empty-label) --- [*@fengnana*]
         - [no-empty-pattern.md](http://smocean.github.io/docs/rules/no-empty-pattern) --- [*@fengnana*]
