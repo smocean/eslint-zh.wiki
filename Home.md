@@ -48,7 +48,7 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
         - [comma-spacing.md](http://smocean.github.io/docs/rules/comma-spacing) --- [*@molee1905*]
         - [comma-style.md](http://smocean.github.io/docs/rules/comma-style) --- [*@molee1905*]
         - [complexity.md](http://smocean.github.io/docs/rules/complexity) --- [*@fengnana*]
-        - [computed-property-spacing.md](http://smocean.github.io/docs/rules/computed-property-spacing)
+        - [computed-property-spacing.md](http://smocean.github.io/docs/rules/computed-property-spacing) --- [*@molee1905*]
         - [consistent-return.md](http://smocean.github.io/docs/rules/consistent-return) --- [*@molee1905*]
         - [consistent-this.md](http://smocean.github.io/docs/rules/consistent-this) --- [*@molee1905*]
         - [constructor-super.md](http://smocean.github.io/docs/rules/constructor-super) --- [*@molee1905*]
