@@ -23,12 +23,12 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
             - [reporting-bugs.md](http://smocean.github.io/docs/developer-guide/contributing/reporting-bugs) --- [*@molee1905*]
             - [working-on-issues.md](http://smocean.github.io/docs/developer-guide/contributing/working-on-issues) --- [*@molee1905*]
         - [development-environment.md](http://smocean.github.io/docs/developer-guide/development-environment) --- [*@maoshuyu*]
-        - [governance.md](http://smocean.github.io/docs/developer-guide/governance) --- [*@yanggao40*]
-        - [index.md](http://smocean.github.io/docs/developer-guide/index) --- [*@maoshuyu*]
-        - [nodejs-api.md](http://smocean.github.io/docs/developer-guide/nodejs-api) --- [*@yanggao40*]
-        - [shareable-configs.md](http://smocean.github.io/docs/developer-guide/shareable-configs) --- [*@maoshuyu*]
-        - [source-code.md](http://smocean.github.io/docs/developer-guide/source-code) --- [*@maoshuyu*]
-        - [unit-tests.md](http://smocean.github.io/docs/developer-guide/unit-tests) --- [*@molee1905*]
+        - [governance.md](http://smocean.github.io/docs/developer-guide/governance) --- [*@yanggao40*] --- [*@hacke2*]
+        - [index.md](http://smocean.github.io/docs/developer-guide/index) --- [*@maoshuyu*] --- [*@hacke2*]
+        - [nodejs-api.md](http://smocean.github.io/docs/developer-guide/nodejs-api) --- [*@yanggao40*] --- [*@hacke2*]
+        - [shareable-configs.md](http://smocean.github.io/docs/developer-guide/shareable-configs) --- [*@maoshuyu*] --- [*@hacke2*]
+        - [source-code.md](http://smocean.github.io/docs/developer-guide/source-code) --- [*@maoshuyu*] --- [*@hacke2*]
+        - [unit-tests.md](http://smocean.github.io/docs/developer-guide/unit-tests) --- [*@molee1905*] --- [*@hacke2*]
         - [working-with-custom-formatters.md](http://smocean.github.io/docs/developer-guide/working-with-custom-formatters)
         - [working-with-plugins.md](http://smocean.github.io/docs/developer-guide/working-with-plugins) --- [*@molee1905*]
         - [working-with-rules.md](http://smocean.github.io/docs/developer-guide/working-with-rules) --- [*@molee1905*]
@@ -260,3 +260,4 @@ mixed分支是中英文混合的翻译出版，alpha分支是校对版，稍后�
 [*@wqllpw*]: https://github.com/wqllpw
 [*@yanggao40*]: https://github.com/yanggao40
 [*@ybbjegj*]: https://github.com/ybbjegj
+[*@hacke2*]: https://github.com/hacke2
